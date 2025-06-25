@@ -4,9 +4,9 @@ import com.example.auth.domain.model.MyUser
 import com.google.firebase.auth.ktx.auth
 import com.google.firebase.ktx.Firebase
 import kotlinx.coroutines.tasks.await
-import java.time.temporal.IsoFields
+import javax.inject.Inject
 
-class RemoteDataSourceImpl : RemoteDataSource {
+class RemoteDataSourceImpl@Inject constructor() : RemoteDataSource {
     override suspend fun login(email: String, password: String): MyUser {
         val login = Firebase.auth
         login.signInWithEmailAndPassword(email, password).await()

@@ -22,6 +22,7 @@
     <string name="title_dashboard">title_dashboard\n</string>
     <string name="title_notifications">title_notifications</string>
     <string name="title_home">title_home</string>
+    <string name="chat_home">Chat Home</string>
     <string-array name="rooms_fragments_titles">
         <item>MyRoomsFragment</item>
         <item>AllRoomsFragment</item>
