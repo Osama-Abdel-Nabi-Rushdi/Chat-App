@@ -23,6 +23,12 @@
     <string name="title_notifications">title_notifications</string>
     <string name="title_home">title_home</string>
     <string name="chat_home">Chat Home</string>
+    <string name="loading">loading...</string>
+    <string name="send">Send</string>
+    <string name="add_chat">Add Chat</string>
+    <string name="enter_e_mail">Enter e-mail</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
     <string-array name="rooms_fragments_titles">
         <item>MyRoomsFragment</item>
         <item>AllRoomsFragment</item>

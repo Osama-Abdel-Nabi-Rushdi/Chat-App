@@ -1,8 +1,8 @@
 package com.example.auth.data.repo
 
+import com.example.app.domain.models.MyUser
 import com.example.auth.data.repo.data_source.RemoteDataSource
 import com.example.auth.domain.AuthRepo
-import com.example.auth.domain.model.MyUser
 import javax.inject.Inject
 
 class AuthRepoImpl @Inject constructor(
@@ -26,6 +26,13 @@ class AuthRepoImpl @Inject constructor(
     override suspend fun logout(): Boolean {
         return if (connectivity.isOnline())
             remoteDataSource.logout()
+        else
+            throw Exception("No internet connection")
+    }
+
+    override suspend fun addUser(user: MyUser): Boolean {
+        return if (connectivity.isOnline())
+            remoteDataSource.addUser(user)
         else
             throw Exception("No internet connection")
     }

@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:654718038529:android:f278feed434c9667be0600",
         "android_client_info": {
-          "package_name": "com.example.auth"
+          "package_name": "com.example.app"
         }
       },
       "oauth_client": [],
